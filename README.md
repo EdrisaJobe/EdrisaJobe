@@ -2,7 +2,7 @@
 
 🌐 **Full Stack Developer** | 💡 **Tech Enthusiast** | 🧰 **Always Building Something New**
 
-🤖 **Currently Integrating Web Development with building Machine Learning models**
+🤖 **Currently Integrating Web Development with Machine Learning models and cool MCPs**
 
 Welcome to my GitHub profile! I'm passionate about creating beautiful, functional websites and innovative projects. Feel free to explore my work and connect with me!
 
