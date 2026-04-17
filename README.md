@@ -2,7 +2,7 @@
 
 🌐 **Full Stack Developer** | 💡 **Tech Enthusiast** | 🧰 **Always Building Something New**
 
-🤖 **Currently Integrating AI with various applications and prioritizing security.**
+🤖 **Currently Integrating AI with various applications and prioritizing best security practices.**
 
 Welcome to my GitHub profile! I'm passionate about creating beautiful, functional websites and innovative projects. Feel free to explore my work and connect with me!
 
