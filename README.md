@@ -4,7 +4,7 @@
 
 Building AI-powered tools and applications for the better of mankind. Previously NASA (via USRA) and NYS Office of Information Technology. CompTIA Security+ certified.
 
-Welcome to my GitHub! I build production systems that blend AI, security, and scale — and I ship my own products on the side. Feel free to explore my work and connect with me!
+Welcome to my GitHub! I build production systems that blend AI, security, and scale and I ship my own products on the side. Feel free to explore my work and connect with me!
 
 ---
 
