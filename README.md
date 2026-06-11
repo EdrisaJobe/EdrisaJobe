@@ -77,6 +77,6 @@ Welcome to my GitHub! I build production systems that blend AI, security, and sc
 
 <div align="center">
 
-✨ **"Shipping code is just the beginning — the real magic happens in iteration."** ✨
+✨ **"Shipping code is just the beginning the real magic happens in iteration."** ✨
 
 </div>
