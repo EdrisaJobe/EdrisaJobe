@@ -18,9 +18,9 @@ Welcome to my GitHub! I build production systems that blend AI, security, and sc
 
 ## 🌟 What I'm Building
 
-- 🔍 **[CodeCritic.io](https://codecritic.io)** — AI-powered AppSec code review platform using LangGraph multi-agent workflows and RAG, grounded in OWASP Top 10 and CWE references
-- ✍️ **[AutoBlogs.io](https://autoblogs.io)** — AI blog generation SaaS producing SEO-optimized content via OpenAI, with Stripe billing and real-time analytics
-- 🛰️ **app.cntient.earth** — Satellite feasibility analysis and mission planning at Cognitive Space, with async ingestion pipelines processing 1,000+ concurrent jobs
+- 🔍 **[CodeCritic.io](https://codecritic.io)** — AI-powered AppSec code review platform using LangGraph multi-agent workflows and RAG, grounded in OWASP Top 10 and CWE references.
+- ✍️ **[QuickFill.io](https://quickfill.io)** — AI powered application to make filling out documents much easier and more efficient.
+- 🛰️ **app.cntient.earth** — Satellite feasibility analysis and mission planning at Cognitive Space, with async ingestion pipelines processing 1,000+ concurrent jobs.
 
 ---
 
