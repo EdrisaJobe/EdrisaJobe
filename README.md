@@ -1,6 +1,6 @@
 # Hello, I'm Edrisa Jobe! 👋
 
-🛰️ **Full Stack Engineer** | 🤖 **AI & Application Security** | 🚀 **Founder of AutoBlogs.io & CodeCritic.io**
+🛰️ **Full Stack Engineer** | 🤖 **AI & Systems Architect** | 🚀 **Founder of QuickFill.io & CodeCritic.io**
 
 Building AI-powered tools and applications for the better of mankind. Previously NASA (via USRA) and NYS Office of Information Technology. CompTIA Security+ certified.
 
